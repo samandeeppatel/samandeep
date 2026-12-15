@@ -1,0 +1,9 @@
+# Simple Interest Calculator
+
+Calculates simple interest and total amount from principal ($P$), annual rate ($R$ in %), and time ($T$ in years).
+
+- **Simple Interest:** $SI = (P \times R \times T) / 100$
+- **Total Amount:** $A = P + SI$
+
+## Example
+$P = 10000$, $R = 6.5\%$, $T = 3$ years $\rightarrow$ $SI = 1950$, $A = 11950$.
